@@ -77,7 +77,7 @@ Plataforma web multi-tenant para la gestión integral de gimnasios y centros dep
 
 **Tecnologías:** Next.js · TypeScript · Node.js · Express · PostgreSQL · Neon
 
-[![Kivra](https://img.shields.io/badge/Kivra-Visitar%20plataforma-008B8B?style=for-the-badge)](https://kivrasaas.vercel.app)
+[![Kivra](https://img.shields.io/badge/Kivra-Visitar%20plataforma-008B8B?style=for-the-badge)](https://kivra.com.ar)
 
 ### RENASER | Sistema de gestión de turnos
 
