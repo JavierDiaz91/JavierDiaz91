@@ -10,7 +10,7 @@ Desarrollo de aplicaciones web, APIs y soluciones SaaS.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil%20profesional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javier-diaz-225921210/)
 [![Email](https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diazjavier769@gmail.com)
-[![CV](https://img.shields.io/badge/CV-Descargar%20PDF-475569?style=for-the-badge)](https://github.com/JavierDiaz91/JavierDiaz91/blob/main/Cv-Javier%20Diaz.pdf)
+[![CV](https://img.shields.io/badge/CV-Descargar%20PDF-475569?style=for-the-badge)](https://github.com/JavierDiaz91/JavierDiaz91/blob/main/CV-Javier-Diaz.pdf)
 
 </div>
 
